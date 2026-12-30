@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="386" viewBox="0 0 1120 386" role="img" aria-labelledby="title desc">
+<title id="title">AYAMIL Developers — Engineering intelligence</title><desc id="desc">Royal-blue architectural layers representing interface design, application logic and intelligent systems, with light traveling between them.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07142f"/><stop offset=".55" stop-color="#102b68"/><stop offset="1" stop-color="#07152c"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#0552df" stop-opacity=".65"/><stop offset="1" stop-color="#0552df" stop-opacity="0"/></radialGradient>
+ <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#144daf" stop-opacity=".72"/><stop offset="1" stop-color="#06204c" stop-opacity=".9"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#406ffd"/><stop offset=".6" stop-color="#a5e7ff"/><stop offset="1" stop-color="#3662da"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#b2d6ff" stroke-opacity=".065"/></pattern>
+ <clipPath id="clip"><rect width="1120" height="386" rx="22"/></clipPath>
+</defs>
+<style>
+ .flow{stroke-dasharray:15 180;animation:travel 4s linear infinite}.node{animation:signal 4s ease-in-out infinite}.node2{animation:signal 4s 1.3s ease-in-out infinite}.node3{animation:signal 4s 2.6s ease-in-out infinite}.sweep{animation:beam 6s ease-in-out infinite}
+ @keyframes travel{to{stroke-dashoffset:-195}}@keyframes signal{0%,100%{opacity:.65}50%{opacity:1}}@keyframes beam{0%,100%{transform:translateY(-6px);opacity:.58}50%{transform:translateY(8px);opacity:.95}}
+ @media(prefers-reduced-motion:reduce){.flow,.node,.node2,.node3,.sweep{animation:none}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1120" height="386" fill="url(#bg)"/><ellipse cx="853" cy="154" rx="366" ry="250" fill="url(#glow)"/><rect width="1120" height="386" fill="url(#grid)"/>
+<path d="M0 0H12V386H0Z" fill="#0552df"/><path d="M515 0L900 386M610 0L995 386" stroke="#8eaaff" stroke-opacity=".12"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="48" y="42" width="40" height="4" rx="2" fill="#83dfff"/><text x="102" y="49" fill="#b7d6ff" font-family="monospace" font-size="15" letter-spacing="3">AYAMIL CODERS / ENGINEERING</text>
+<text x="45" y="130" fill="#fff" font-size="67" font-weight="700" letter-spacing="-2">Ayamil</text>
+<text x="45" y="193" fill="#d1e3ff" font-size="65" font-weight="700" letter-spacing="-2">Developers</text>
+<text x="49" y="247" fill="#d6e5fa" font-size="25">Building digital experiences.</text><text x="49" y="278" fill="#d6e5fa" font-size="25">Engineering intelligent systems.</text>
+<path d="M49 309H493" stroke="#b6d7fd" stroke-opacity=".3"/>
+<text x="49" y="341" fill="#b0c9ec" font-size="14" font-family="monospace" letter-spacing="1.3">WEB / AI / SOFTWARE ENGINEERING</text>
+</g>
+<g stroke-linejoin="round">
+<path d="M674 90L834 42 1003 103 843 151Z M674 171L834 123 1003 184 843 232Z M674 252L834 204 1003 265 843 313Z" fill="url(#face)" stroke="url(#edge)" stroke-width="1.6"/>
+<path d="M674 90v14l169 61 160-48v-14M674 171v14l169 61 160-48v-14M674 252v14l169 61 160-48v-14" fill="#0b2658" stroke="#4677d8" stroke-width="1.5"/>
+<path d="M674 90L843 151V165M674 171L843 232V246M674 252L843 313V327" fill="none" stroke="#8bbdff" opacity=".6"/>
+<path d="M674 104V252M1003 117V265M843 165V313M834 42V204" fill="none" stroke="#9adfff" stroke-opacity=".27" stroke-dasharray="4 7"/>
+<!-- interface plane -->
+<g fill="none" stroke="#b5d9ff" stroke-width="2.1"><path d="M754 86l34-10 80 29-34 10Z"/><path d="M790 78l-6 13 35 13M870 74l42 15 33-10M861 87l44 16"/><path d="M739 97l24 9m8 3 26 9"/></g>
+<!-- service plane -->
+<g fill="#83dfff" stroke="#83dfff" stroke-width="2"><path d="M750 168L802 153 847 170 895 156 938 173M847 170l-34 18 45 16 41-13" fill="none"/><circle cx="750" cy="168" r="4"/><circle cx="802" cy="153" r="4"/><circle cx="847" cy="170" r="6" class="node"/><circle cx="895" cy="156" r="4"/><circle cx="938" cy="173" r="4"/><circle cx="813" cy="188" r="4"/><circle cx="858" cy="204" r="4"/><circle cx="899" cy="191" r="4"/></g>
+<!-- intelligence plane -->
+<g fill="#a8eaff" stroke="#a8eaff"><path d="M758 257L798 239 843 257 888 240 935 255M798 239l-17 35 62-17 62 17-17-34M781 274l62 23 62-23M843 257v40" fill="none" stroke-width="1.6"/><circle cx="758" cy="257" r="3"/><circle cx="798" cy="239" r="4"/><circle cx="843" cy="257" r="6" class="node2"/><circle cx="888" cy="240" r="4"/><circle cx="935" cy="255" r="3"/><circle cx="781" cy="274" r="4"/><circle cx="905" cy="274" r="4"/><circle cx="843" cy="297" r="4"/></g>
+<path d="M674 90V266L843 327L1003 279V103L834 42L674 90" fill="none" stroke="#a7edff" stroke-width="3" stroke-linecap="round" class="flow"/>
+<g class="sweep" fill="none"><path d="M702 200l132 48 135-40" stroke="#8ddfff" stroke-width="1.3"/><path d="M702 201l132 48 135-40" stroke="#8ddfff" stroke-width="7" opacity=".12"/></g>
+<g font-family="monospace" font-size="13" fill="#d8eaff"><text x="1014" y="106">UI</text><text x="1014" y="187">API</text><text x="1014" y="268">AI</text></g>
+</g>
+<path d="M548 345h49l15-15h65" fill="none" stroke="#8cc4ff" stroke-opacity=".45" stroke-width="1.5"/><circle cx="677" cy="330" r="4" fill="#8ce8ff" class="node3"/>
+<path d="M1077 33h15v15M1077 352h15v-15" fill="none" stroke="#9dbfff" stroke-width="2" stroke-opacity=".8"/>
+</g><rect x=".75" y=".75" width="1118.5" height="384.5" rx="22" fill="none" stroke="#507aca" stroke-opacity=".75" stroke-width="1.5"/>
+</svg>
