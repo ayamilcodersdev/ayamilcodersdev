@@ -1,52 +1,40 @@
-# Ayamil Coders · Developers
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ayamilcodersdev/ayamilcodersdev/main/assets/ayamil-developers.svg" alt="Ayamil Developers — engineering intelligence" width="100%">
+</p>
+
+# Ayamil Developers
 
 **Engineering intelligence. Empowering the future.**
 
-We are the development and engineering profile of **AYAMIL CODERS (SMC-PRIVATE) LIMITED**, a remote-first software development company based in Sadiqabad, Punjab, Pakistan. This account brings together documented applications, independent portfolio concepts and developer experiments.
+Ayamil Developers is the official engineering profile of **AYAMIL CODERS (SMC-PRIVATE) LIMITED**, a remote-first technology company based in Sadiqabad, Punjab, Pakistan. Our work brings web development, intelligent automation and practical software engineering together to create modern, useful digital experiences.
 
-[Company website](https://ayamilcoders.com/) · [Engineering services](https://ayamilcoders.com/services) · [Developer portfolio](https://ayamilcodersdev.github.io/website_portfolio/) · [Internship program](https://intern.ayamilcoders.com/) · [Ayamil Defense](https://github.com/ayamil-defense)
+[Company website](https://ayamilcoders.com/) · [Our services](https://ayamilcoders.com/services) · [Contact](https://ayamilcoders.com/contact)
 
----
+## Our engineering landscape
 
-## What we build
-
-| Focus | Engineering scope |
+| Discipline | What we do |
 | :--- | :--- |
-| Web applications | Responsive interfaces, Laravel and React applications, APIs and integrations |
-| AI development | Assistants, document-grounded workflows, automation and prototype evaluation |
-| Software quality | Debugging, application maintenance, testing and accessibility |
-| Developer education | Independent learning projects, documented examples and portfolio practice |
+| **Web development** | Responsive business websites, applications, interfaces, APIs and integrations. |
+| **UI/UX and digital experiences** | Accessible interfaces, thoughtful user journeys, and distinctive, responsive visual design. |
+| **AI and automation** | AI assistants, document-grounded systems, workflow automation and development experiments. |
+| **Software engineering** | Maintainable architectures, testing, debugging, technical documentation and ongoing improvement. |
+| **Developer education** | Independent learning projects, engineering examples and portfolio development. |
 
-### Selected work
+## About this GitHub account
 
-| Project | Explore |
-| :--- | :--- |
-| [Ayamil Coders website](https://github.com/ayamilcodersdev/ayamilcoders) | Laravel, Inertia, React, TypeScript and Vite application; [live site](https://ayamilcoders.com/) |
-| [Website portfolio](https://github.com/ayamilcodersdev/website_portfolio) | [Browse live independent website concepts](https://ayamilcodersdev.github.io/website_portfolio/) |
-| [School websites](https://github.com/ayamilcodersdev/school_websites) | Responsive educational information concepts |
-| [Sports websites](https://github.com/ayamilcodersdev/sports_websites) | Fitness, sport and club website concepts |
-| [Pharmacy websites](https://github.com/ayamilcodersdev/pharmacy_websites) | Informational website concepts, not medical advice or ordering services |
-| [Real estate websites](https://github.com/ayamilcodersdev/real_estate_websites) | Property viewing and agency website concepts, not live listings |
-| [Ayamil AI](https://github.com/ayamilcodersdev/ayamil-ai) | FastAPI and web-based AI interface prototype |
+Our public repositories represent a range of development work: website concepts, frontend and full-stack applications, technical prototypes, reusable learning resources and developer tooling. The goal is to demonstrate our engineering approach and make individual projects understandable through their own documentation.
 
-The portfolio contains independent design and engineering concepts. Projects based on public records are not commissioned work or endorsements by the featured organizations; individual repositories document their scope and sources.
+Portfolio concepts are independent demonstrations rather than claims of client commissions or endorsements. Project scope, usage and limitations are documented where applicable.
 
-## Engineering practices
+## How we work
 
-- Clear project scope and structured implementation.
-- Responsive design, semantic interfaces and keyboard accessibility.
-- Reproducible tests, documented limitations and maintainable code.
-- Review and approval before changing production systems or handling sensitive data.
+We value clear requirements, thoughtful design, responsive implementation and testable code. Our approach combines modern web technologies and AI with practical engineering discipline: build with purpose, review carefully, and keep improving.
 
-**Technology:** HTML · CSS · JavaScript · TypeScript · React · Tailwind CSS · Laravel · PHP · Python · FastAPI · Git
+**Core technologies:** HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, PHP, Laravel, Python, FastAPI and Git.
 
-## Learn, collaborate, connect
+## Our ecosystem
 
-Explore our [official internship program](https://intern.ayamilcoders.com/). The program is centered on personal learning projects and portfolio development; current opportunities and eligibility are published on the portal.
-
-For defensive engineering resources, visit [Ayamil Defense](https://github.com/ayamil-defense).
-
-[About Ayamil Coders](https://ayamilcoders.com/about) · [Contact the team](https://ayamilcoders.com/contact) · [LinkedIn](https://www.linkedin.com/company/ayamilcoders/) · [Instagram](https://www.instagram.com/ayamilcoders/)
+[Explore Ayamil Coders](https://ayamilcoders.com/about) · [Ayamil Defense](https://github.com/ayamil-defense) · [Official internship program](https://intern.ayamilcoders.com/) · [LinkedIn](https://www.linkedin.com/company/ayamilcoders/)
 
 ---
 
