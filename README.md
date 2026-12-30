@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ayamilcodersdev/ayamilcodersdev/main/assets/ayamil-developers.svg" alt="Ayamil Developers — engineering intelligence" width="100%">
+  <img src="https://raw.githubusercontent.com/ayamilcodersdev/ayamilcodersdev/main/assets/ayamil-pixel-profile.svg" alt="Ayamil Coders Developers — animated pixel-matrix identity, engineering disciplines, integrity, audit, verification, and 206 public commits across 13 of 14 days (17–30 December 2026 UTC)." width="100%">
 </p>
 
 # Ayamil Developers
@@ -11,10 +11,6 @@ Ayamil Developers is the official engineering profile of **AYAMIL CODERS (SMC-PR
 [Company website](https://ayamilcoders.com/) · [Our services](https://ayamilcoders.com/services) · [Contact](https://ayamilcoders.com/contact)
 
 ## Our engineering landscape
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ayamilcodersdev/ayamilcodersdev/main/assets/engineering-process.svg" alt="Animated engineering workflow: interfaces, applications and intelligence" width="100%">
-</p>
 
 | Discipline | What we do |
 | :--- | :--- |
@@ -32,11 +28,13 @@ Portfolio concepts are independent demonstrations rather than claims of client c
 
 ## Engineering activity
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ayamilcodersdev/ayamilcodersdev/main/assets/public-activity.svg" alt="206 recorded commits across six selected public repositories, 13 active days out of 14, 17–30 December 2026 UTC" width="100%">
-</p>
-
 *Source: GitHub commit history of six selected public engineering repositories. Daily UTC counts, 17–30 December 2026; 30 December is partial. This is a dated, animated activity snapshot, not the full GitHub contribution calendar.*
+
+## Integrity · Audit · Verification
+
+- **Integrity:** Build with care and preserve project scope.
+- **Audit:** Review code and documentation with evidence.
+- **Verification:** Test behavior and record limitations before delivery.
 
 ## How we work
 
@@ -47,10 +45,6 @@ We value clear requirements, thoughtful design, responsive implementation and te
 ## Our ecosystem
 
 [Explore Ayamil Coders](https://ayamilcoders.com/about) · [Ayamil Defense](https://github.com/ayamil-defense) · [Official internship program](https://intern.ayamilcoders.com/) · [LinkedIn](https://www.linkedin.com/company/ayamilcoders/)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ayamilcodersdev/ayamilcodersdev/main/assets/closing-motion.svg" alt="Ayamil Coders: design, build, evolve" width="100%">
-</p>
 
 ---
 
